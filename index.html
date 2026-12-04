@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="16 Nails & Spa is an independent nail salon in Barrhaven, Ottawa offering acrylic, Bio Gel and Solar Gel sets, custom nail art, manicures, pedicures and waxing. Visit us at 3091 Strandherd Dr, Unit 7, Nepean, or call (613) 206-1616." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%239a6b4f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23faf6f1' text-anchor='middle'%3E16%3C/text%3E%3C/svg%3E" />
+<title>16 Nails &amp; Spa — Nail Salon in Barrhaven, Ottawa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#faf6f1;
+    --bg-soft:#f3ece3;
+    --surface:#fffdfa;
+    --ink:#2e2620;
+    --ink-soft:#6f6156;
+    --line:#e3d7c8;
+    --accent:#9a6b4f;
+    --accent-deep:#7d543c;
+    --accent-soft:#efe0d2;
+    --blush:#e8cdbd;
+    --sage:#b9bfae;
+    --gold:#c2a15c;
+    --shadow:0 18px 44px rgba(62,44,30,.10);
+    --radius:22px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1d1815;
+      --bg-soft:#262019;
+      --surface:#2a231d;
+      --ink:#f2e9df;
+      --ink-soft:#c4b3a2;
+      --line:#453a30;
+      --accent:#d3a583;
+      --accent-deep:#e6c3a5;
+      --accent-soft:#3a2d22;
+      --blush:#5a4234;
+      --sage:#4c5343;
+      --gold:#d8bc7e;
+      --shadow:0 18px 44px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{animation:none!important;transition:none!important}
+  }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-weight:300;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.12;margin:0}
+  p{margin:0}
+  a{color:var(--accent-deep)}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  @media (min-width:720px){.wrap{width:min(1120px,100% - 72px)}}
+
+  /* ---------- top strip ---------- */
+  .topbar{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:16px 0 4px;
+  }
+  .wordmark{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:1.35rem;font-weight:600;letter-spacing:.02em;color:var(--ink);
+    text-decoration:none;line-height:1;
+  }
+  .wordmark span{color:var(--accent)}
+  .topnav{display:flex;gap:4px;flex-wrap:wrap}
+  .topnav a{
+    color:var(--ink-soft);text-decoration:none;font-size:.92rem;font-weight:400;
+    letter-spacing:.06em;text-transform:uppercase;
+    padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;
+  }
+  .topnav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+  @media (max-width:560px){
+    .topnav a{padding:10px 8px;font-size:.84rem}
+    .topbar{flex-wrap:nowrap}
+    .wordmark{font-size:1.12rem;white-space:nowrap}
+    .topnav{flex-wrap:nowrap;gap:0}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:34px 0 56px}
+  .hero-grid{display:grid;gap:40px;align-items:center}
+  @media (min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:56px}}
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);
+    font-weight:500;margin-bottom:20px;
+  }
+  .hero-eyebrow::before{content:"";width:34px;height:1px;background:var(--accent)}
+  .hero h1{font-size:clamp(3rem,11vw,5.4rem);font-weight:500;letter-spacing:.01em}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero-sub{
+    margin-top:20px;font-size:1.13rem;color:var(--ink-soft);max-width:34ch;line-height:1.7;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:52px;padding:13px 26px;border-radius:999px;
+    font-family:"Jost",sans-serif;font-size:1rem;font-weight:500;letter-spacing:.03em;
+    text-decoration:none;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s ease,background .18s ease,color .18s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-call{background:var(--accent);color:#fff8f1}
+  .btn-call:hover{background:var(--accent-deep)}
+  @media (prefers-color-scheme: dark){.btn-call{color:#241a12}}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent-deep)}
+  .hero-meta{
+    margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;
+    color:var(--ink-soft);font-size:.95rem;
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:8px}
+  .hero-meta svg{flex:none}
+
+  /* hero artwork — pure SVG/CSS, no photos */
+  .art{
+    position:relative;border-radius:190px 190px var(--radius) var(--radius);
+    background:linear-gradient(160deg,var(--accent-soft),var(--bg-soft) 62%,var(--blush));
+    border:1px solid var(--line);
+    padding:38px 30px 30px;overflow:hidden;box-shadow:var(--shadow);
+  }
+  .art::after{
+    content:"";position:absolute;inset:auto -70px -90px auto;width:230px;height:230px;
+    border-radius:50%;border:1px solid var(--line);opacity:.7;pointer-events:none;
+  }
+  .art svg{display:block;width:100%;height:auto}
+  .art-caption{
+    margin-top:20px;text-align:center;font-family:"Cormorant Garamond",Georgia,serif;
+    font-style:italic;font-size:1.12rem;color:var(--ink-soft);
+  }
+  .swatches{display:flex;justify-content:center;gap:10px;margin-top:14px}
+  .swatches i{width:20px;height:20px;border-radius:50% 50% 50% 6px;display:block;border:1px solid rgba(0,0,0,.06)}
+
+  /* ---------- sections ---------- */
+  section{padding:54px 0}
+  .section-head{max-width:640px;margin-bottom:34px}
+  .section-head .kicker{
+    font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);
+    font-weight:500;display:block;margin-bottom:12px;
+  }
+  .section-head h2{font-size:clamp(2rem,6vw,2.9rem)}
+  .section-head p{margin-top:12px;color:var(--ink-soft);font-size:1.05rem}
+
+  .services{background:var(--bg-soft);border-block:1px solid var(--line)}
+  .svc-grid{display:grid;gap:16px}
+  @media (min-width:640px){.svc-grid{grid-template-columns:1fr 1fr}}
+  .svc{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 26px;display:flex;gap:20px;align-items:flex-start;
+  }
+  .svc-icon{
+    flex:none;width:54px;height:54px;border-radius:16px;background:var(--accent-soft);
+    display:grid;place-items:center;color:var(--accent-deep);
+  }
+  .svc h3{font-size:1.5rem;margin-bottom:6px}
+  .svc p{color:var(--ink-soft);font-size:.99rem;line-height:1.6}
+  .svc .num{
+    margin-left:auto;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;
+    color:var(--accent);font-size:1.05rem;flex:none;
+  }
+
+  .about-grid{display:grid;gap:36px;align-items:center}
+  @media (min-width:900px){.about-grid{grid-template-columns:1fr 1fr;gap:60px}}
+  .about-copy h2{font-size:clamp(2rem,6vw,2.9rem);margin-bottom:16px}
+  .about-copy p{color:var(--ink-soft);font-size:1.06rem}
+  .about-copy p + p{margin-top:14px}
+  .about-copy strong{color:var(--ink);font-weight:500}
+  .facts{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+  .fact{padding:22px 26px;display:flex;gap:18px;align-items:baseline}
+  .fact + .fact{border-top:1px solid var(--line)}
+  .fact dt{
+    flex:none;width:158px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);font-weight:500;padding-top:3px;
+  }
+  @media (max-width:480px){
+    .fact{flex-direction:column;gap:4px}
+    .fact dt{width:auto;padding-top:0}
+  }
+  .fact dd{margin:0;font-size:1.02rem}
+  dl.facts{margin:0}
+
+  /* ---------- visit ---------- */
+  .visit{background:var(--bg-soft);border-top:1px solid var(--line)}
+  .visit-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:26px;
+    box-shadow:var(--shadow);overflow:hidden;display:grid;
+  }
+  @media (min-width:860px){.visit-card{grid-template-columns:1.1fr .9fr}}
+  .visit-info{padding:34px 30px}
+  @media (min-width:860px){.visit-info{padding:44px 42px}}
+  .visit-info h2{font-size:clamp(2rem,6vw,2.7rem);margin-bottom:18px}
+  .visit-row{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+  .visit-row:first-of-type{border-top:none}
+  .visit-row svg{flex:none;margin-top:3px;color:var(--accent)}
+  .visit-row .label{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:500;display:block;margin-bottom:2px}
+  .visit-row .value{font-size:1.08rem;line-height:1.5}
+  .visit-row a.value{color:var(--ink);text-decoration:none;font-weight:400}
+  .visit-row a.value:hover{color:var(--accent-deep);text-decoration:underline}
+  .visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .visit-art{
+    min-height:260px;position:relative;
+    background:
+      radial-gradient(circle at 88% 12%, var(--blush) 0 46px, transparent 47px),
+      radial-gradient(circle at 8% 10%, var(--sage) 0 34px, transparent 35px),
+      linear-gradient(150deg,var(--accent-soft),var(--bg-soft));
+    display:grid;place-items:center;padding:34px;
+  }
+  .visit-art svg{width:min(250px,72%);height:auto}
+  .visit-note{margin-top:16px;color:var(--ink-soft);font-size:.95rem;text-align:center;max-width:26ch}
+
+  /* ---------- footer ---------- */
+  footer{padding:44px 0 52px;border-top:1px solid var(--line)}
+  .foot-grid{display:grid;gap:22px}
+  @media (min-width:760px){.foot-grid{grid-template-columns:1fr auto;align-items:start}}
+  .foot-name{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;font-weight:600}
+  .foot-name span{color:var(--accent)}
+  .foot-details{color:var(--ink-soft);font-size:.96rem;margin-top:6px;line-height:1.7}
+  .foot-details a{color:var(--ink-soft)}
+  .concept{
+    color:var(--ink-soft);font-size:.92rem;font-style:italic;
+    font-family:"Cormorant Garamond",Georgia,serif;font-size:1.05rem;
+  }
+  .foot-bottom{
+    margin-top:30px;padding-top:20px;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;
+    color:var(--ink-soft);font-size:.88rem;
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap topbar">
+  <a class="wordmark" href="#top">16 <span>Nails &amp; Spa</span></a>
+  <nav class="topnav" aria-label="Page sections">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-eyebrow">Barrhaven · Ottawa</span>
+        <h1>16 Nails <em>&amp; Spa</em></h1>
+        <p class="hero-sub">An independent nail salon in the heart of Barrhaven — for beautifully finished sets, custom nail art, and unhurried manicures and pedicures.</p>
+        <div class="hero-actions">
+          <a class="btn btn-call" href="tel:+16132061616">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (613) 206-1616
+          </a>
+          <a class="btn btn-ghost" href="#visit">Plan your visit</a>
+        </div>
+        <div class="hero-meta">
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            3091 Strandherd Dr, Unit 7, Nepean
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+            Independent &amp; locally run
+          </span>
+        </div>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 340 300" role="img" aria-label="">
+          <!-- arch backdrop -->
+          <path d="M60 290 V150 a110 110 0 0 1 220 0 V290 Z" fill="none" stroke="var(--accent)" stroke-width="1.4" opacity=".55"/>
+          <path d="M82 290 V158 a88 88 0 0 1 176 0 V290 Z" fill="var(--surface)" opacity=".55"/>
+          <!-- polish bottle -->
+          <g>
+            <rect x="146" y="52" width="48" height="34" rx="5" fill="var(--ink)"/>
+            <rect x="158" y="86" width="24" height="14" rx="3" fill="var(--gold)"/>
+            <path d="M132 118 q38 -18 76 0 l8 118 a14 14 0 0 1 -14 15 h-64 a14 14 0 0 1 -14 -15 Z" fill="var(--blush)"/>
+            <path d="M132 118 q38 -18 76 0 l3 44 q-41 16 -82 0 Z" fill="var(--accent)" opacity=".85"/>
+            <ellipse cx="152" cy="196" rx="7" ry="26" fill="#ffffff" opacity=".35"/>
+          </g>
+          <!-- nail shapes -->
+          <g stroke="var(--accent-deep)" stroke-width="1.3">
+            <path d="M52 236 q0 -34 13 -34 q13 0 13 34 q-13 7 -26 0Z" fill="var(--accent-soft)"/>
+            <path d="M262 226 q0 -30 12 -30 q12 0 12 30 q-12 6 -24 0Z" fill="var(--sage)" opacity=".8"/>
+            <path d="M238 258 q0 -24 10 -24 q10 0 10 24 q-10 5 -20 0Z" fill="var(--blush)"/>
+          </g>
+          <!-- sparkle accents -->
+          <g fill="var(--gold)">
+            <path d="M96 92 l2.6 6.4 6.4 2.6 -6.4 2.6 -2.6 6.4 -2.6 -6.4 -6.4 -2.6 6.4 -2.6Z"/>
+            <path d="M248 108 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/>
+            <circle cx="112" cy="150" r="2.4"/>
+            <circle cx="238" cy="160" r="2.4"/>
+          </g>
+        </svg>
+        <p class="art-caption">Polished, down to the last detail.</p>
+        <div class="swatches">
+          <i style="background:#e8cdbd"></i>
+          <i style="background:#c99b7d"></i>
+          <i style="background:#9a6b4f"></i>
+          <i style="background:#b9bfae"></i>
+          <i style="background:#c2a15c"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">What we do</span>
+        <h2>Services</h2>
+        <p>Everything for hands, feet and finishing touches — call the salon to ask about a service or to arrange your visit.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <div class="svc-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4H9z"/><path d="M10 7h4v3h-4z"/><path d="M7.5 13.5 10 10h4l2.5 3.5L15 21H9Z"/></svg>
+          </div>
+          <div>
+            <h3>Acrylic, Bio Gel &amp; Solar Gel Sets</h3>
+            <p>Full sets in acrylic, Bio Gel and Solar Gel — choose the finish that suits your nails and your routine.</p>
+          </div>
+          <span class="num">01</span>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <div>
+            <h3>Custom Nail Art</h3>
+            <p>Designs made to order — from a single accent nail to a full set with its own personality.</p>
+          </div>
+          <span class="num">02</span>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6.5a1.5 1.5 0 0 0-3 0V11m0-5.5v-2a1.5 1.5 0 0 0-3 0V11m0-7.5a1.5 1.5 0 0 0-3 0V12m6-1a1.5 1.5 0 0 1 3 0v3c0 4-2.5 7-6.5 7S5.5 18.5 4 14.5L2.6 11c-.3-.8.8-1.6 1.5-1L6 12V5.5a1.5 1.5 0 0 1 3 0"/></svg>
+          </div>
+          <div>
+            <h3>Manicures &amp; Pedicures</h3>
+            <p>Classic care for hands and feet — neat, tidy and finished with the polish of your choice.</p>
+          </div>
+          <span class="num">03</span>
+        </article>
+
+        <article class="svc">
+          <div class="svc-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+          </div>
+          <div>
+            <h3>Waxing</h3>
+            <p>Smooth finishing touches, offered right here in the salon alongside your nail services.</p>
+          </div>
+          <span class="num">04</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <span class="kicker" style="font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:500;display:block;margin-bottom:12px">About the salon</span>
+        <h2>A neighbourhood salon, independently run</h2>
+        <p><strong>16 Nails &amp; Spa</strong> is an independent, single-location nail salon in Barrhaven, Ottawa. For about two years, it has been the neighbourhood's own place for sets, nail art, manicures, pedicures and waxing.</p>
+        <p>As a single-location salon, everything happens under one roof on Strandherd Drive — when you call, you reach the salon itself, and the team who answers is the team who looks after you.</p>
+        <p>Until now the salon has lived on its Google listing, which points visitors to its Instagram profile. This page brings its services and visit details together in one place.</p>
+      </div>
+      <dl class="facts">
+        <div class="fact">
+          <dt>Salon</dt>
+          <dd>16 Nails &amp; Spa</dd>
+        </div>
+        <div class="fact">
+          <dt>Type</dt>
+          <dd>Independent, single location</dd>
+        </div>
+        <div class="fact">
+          <dt>Neighbourhood</dt>
+          <dd>Barrhaven, Ottawa</dd>
+        </div>
+        <div class="fact">
+          <dt>Established</dt>
+          <dd>Operating for about two years</dd>
+        </div>
+        <div class="fact">
+          <dt>Find us</dt>
+          <dd>3091 Strandherd Dr, Unit 7, Nepean</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="visit-card">
+        <div class="visit-info">
+          <span class="kicker" style="font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:500;display:block;margin-bottom:12px">Visit us</span>
+          <h2>Find us on Strandherd Drive</h2>
+
+          <div class="visit-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <span class="label">Address</span>
+              <span class="value">3091 Strandherd Dr, Unit 7<br />Nepean, Ottawa, ON K2G 4R1</span>
+            </div>
+          </div>
+
+          <div class="visit-row">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <span class="label">Phone</span>
+              <a class="value" href="tel:+16132061616">(613) 206-1616</a>
+            </div>
+          </div>
+
+          <div class="visit-actions">
+            <a class="btn btn-call" href="tel:+16132061616">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Tap to call
+            </a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=16+Nails+%26+Spa+3091+Strandherd+Dr+Unit+7+Nepean+Ottawa+ON+K2G+4R1" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              Get directions
+            </a>
+          </div>
+        </div>
+
+        <div class="visit-art" aria-hidden="true">
+          <div>
+            <svg viewBox="0 0 200 190">
+              <path d="M30 180 V95 a70 70 0 0 1 140 0 V180 Z" fill="none" stroke="var(--accent)" stroke-width="1.4" opacity=".6"/>
+              <g>
+                <path d="M78 178 q-6 -52 10 -78 q6 26 22 34 q16 -8 22 -34 q16 26 10 78 Z" fill="var(--surface)" opacity=".85"/>
+                <path d="M88 118 q4 -22 12 -30 q6 12 4 30 q-8 4 -16 0Z" fill="var(--blush)"/>
+                <path d="M104 108 q6 -18 14 -24 q5 12 2 26 q-8 2 -16 -2Z" fill="var(--accent)" opacity=".8"/>
+                <path d="M118 118 q8 -14 16 -18 q3 12 -2 24 q-7 0 -14 -6Z" fill="var(--sage)"/>
+              </g>
+              <g fill="var(--gold)">
+                <path d="M44 52 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/>
+                <path d="M152 40 l1.7 4.3 4.3 1.7 -4.3 1.7 -1.7 4.3 -1.7 -4.3 -4.3 -1.7 4.3 -1.7Z"/>
+              </g>
+            </svg>
+            <p class="visit-note">On Strandherd Drive, in the heart of Barrhaven.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-name">16 <span>Nails &amp; Spa</span></div>
+        <p class="foot-details">
+          3091 Strandherd Dr, Unit 7, Nepean, Ottawa, ON K2G 4R1<br />
+          <a href="tel:+16132061616">(613) 206-1616</a>
+        </p>
+      </div>
+      <p class="concept">Concept website prepared for 16 Nails &amp; Spa.</p>
+    </div>
+    <div class="foot-bottom">
+      <span>Barrhaven · Ottawa</span>
+      <span>Acrylic · Bio Gel · Solar Gel · Nail Art · Manicures · Pedicures · Waxing</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
